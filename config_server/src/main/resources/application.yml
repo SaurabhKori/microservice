@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: config_server
+#  cloud:
+#    config:
+#      server:
+#        git:
+#          uri: https://github.com/SaurabhKori/config_server
+#          default-label: main
+#          search-paths: config-repo
+#          clone-on-start: true
+#        bootstrap: true   
+#eureka:
+#  instance:
+#    prefer-ip-address: true   
+#  client:
+#    fetch-registry: true
+#    register-with-eureka: true
+#    service-url:
+#      defaultZone: http://localhost:8004/eureka
+logging:
+  level:
+    org.springframework.cloud: DEBUG    
+server:
+  port: 9000
+  
+  
+             
